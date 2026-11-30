@@ -23,5 +23,5 @@
 - [Electronics 4.pdf](./Electronics%204.pdf)
 - [Electronics 5.pdf](./Electronics%205.pdf)
 - [Electronics 6.pdf](./Electronics%206.pdf)
-- [Electronic 7.pdf](./Electronic%207.pdf)
-- [Electronic 8.pdf](./Electronic%208.pdf)
+- [Electronics 7.pdf](./Electronics%207.pdf)
+- [Electronics 8.pdf](./Electronics%208.pdf)
