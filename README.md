@@ -23,7 +23,5 @@
 - [Electronics 4.pdf](./Electronics%204.pdf)
 - [Electronics 5.pdf](./Electronics%205.pdf)
 - [Electronics 6.pdf](./Electronics%206.pdf)
-
-## Electronic Homework
-- [Electronic Homework Chapter 7.pdf](./Electronic%20Homework%20Chapter%207.pdf)
-- [Electronic Homework Chapter 8.pdf](./Electronic%20Homework%20Chapter%208.pdf)
+- [Electronic 7.pdf](./Electronic%207.pdf)
+- [Electronic 8.pdf](./Electronic%208.pdf)
